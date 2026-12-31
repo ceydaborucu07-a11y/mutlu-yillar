@@ -1,0 +1,144 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mutlu Yıllar, Furkan</title>
+<meta name="claude:search" content="Furkan için bordo ve krem, vintage bir yılbaşı hediyesi. Zarftaki mektup, polaroid albümü, küçük anılar, bir şarkı ve 2027 kapanışı; yazılar ve fotoğraflar sayfada düzenlenir.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#70202D;--deep:#4a111b;--ivory:#F2E8D8;--beige:#d8c6a5;--gold:#b59a62;--ink:#3b231f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ivory:#eadfcb}}
+*{box-sizing:border-box;margin:0}
+body{font:19px/1.55 'Cormorant Garamond',Georgia,serif;background:var(--ivory);color:var(--ink);min-height:100vh;text-align:center;overflow-x:hidden;overflow-wrap:break-word}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;z-index:9;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+section{display:none;min-height:100vh;padding:56px 20px 130px;animation:in 1s ease}
+section.on{display:block}@keyframes in{from{opacity:0;transform:scale(.97)}}
+.dark{background:radial-gradient(circle at 50% 35%,var(--wine),var(--deep));color:var(--ivory);position:relative;overflow:hidden}
+.dark.on{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px}
+h1,h2{font-weight:400;line-height:1.05}h1{font-size:clamp(44px,13.5vw,96px);font-style:italic;animation:rise 2.2s ease}h1.end{font-size:clamp(38px,11vw,80px)}h2{font-size:clamp(34px,10vw,42px);margin-bottom:18px}
+@keyframes rise{from{opacity:0;letter-spacing:.08em;transform:translateY(20px)}}
+button,.pick{font:600 18px 'Cormorant Garamond',serif;border:1px solid var(--gold);background:var(--wine);color:var(--ivory);padding:12px 26px;border-radius:40px;cursor:pointer;display:inline-block;min-height:46px}
+.star{position:absolute;color:var(--gold);animation:tw 3s infinite alternate}@keyframes tw{to{opacity:.15}}
+.col{max-width:560px;margin:auto}
+.env{position:relative;width:min(320px,86vw);height:200px;margin:110px auto 30px;perspective:800px;cursor:pointer}
+.env i{position:absolute;inset:0;background:#cbb58e;box-shadow:0 18px 30px #3b231f44}
+.env .sheet{inset:12px 16px;background:#fbf5e8;z-index:1;transition:transform 1s .6s;box-shadow:none}
+.env .front{z-index:2;background:linear-gradient(#d8c39c,#c7ae82);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);box-shadow:none}
+.env .flap{z-index:3;height:118px;background:#bfa576;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s,z-index 0s .4s;box-shadow:none}
+.env .seal{position:absolute;z-index:4;left:calc(50% - 28px);top:88px;width:56px;height:56px;border-radius:50%;background:var(--wine);color:var(--beige);font:28px/56px Parisienne,cursive;transition:opacity .3s}
+.env.open .flap{transform:rotateX(180deg);z-index:0}.env.open .sheet{transform:translateY(-105px)}.env.open .seal{opacity:0}
+.paper{background:#fbf5e8;color:var(--ink);padding:28px 22px;box-shadow:0 10px 30px #3b231f33,inset 0 0 50px #b59a6244;margin:20px 0;border:1px solid var(--beige)}
+#letterBox{display:none}#letterBox.on{display:block;animation:in 1.2s}
+.f{display:block;width:100%;border:0;background:transparent;color:inherit;text-align:inherit;font:inherit;resize:none;overflow:hidden;padding:2px}
+.f[readonly]{outline:0;cursor:default}.edit .f{outline:1px dashed var(--gold);background:#b59a6222;margin:6px 0}
+body:not(.edit) .f:placeholder-shown{opacity:.45}
+.script{font:24px/1.7 Parisienne,cursive;text-align:left}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:36px;max-width:900px;margin:30px auto}
+.pol{background:#fdfaf2;color:var(--ink);padding:12px 12px 18px;box-shadow:0 8px 20px #3b231f40;position:relative;transform:rotate(-2deg);align-self:start}
+.pol:nth-child(even){transform:rotate(2.2deg);margin-top:14px}.pol:nth-child(3n){transform:rotate(-.6deg)}
+.pol:before{content:"";position:absolute;top:-11px;left:34%;width:32%;height:23px;background:#d8c6a5cc;transform:rotate(-3deg)}
+.ph{aspect-ratio:1;background:var(--beige) center/cover;display:grid;place-items:center;color:var(--wine);font-size:54px;margin-bottom:10px}
+.ph .pick{display:none;font-size:17px}.edit .ph .pick{display:inline-block}.ph.has span{display:none}
+.title{font-size:23px;font-weight:600}.date{font-style:italic;color:var(--wine)}
+input[type=file],[hidden]{display:none!important}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:10px 10px calc(10px + env(safe-area-inset-bottom,0px));display:none;gap:8px;justify-content:center;z-index:10}
+#bar button{padding:9px 16px;box-shadow:0 4px 14px #0005}
+#msg{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--ivory);padding:10px;z-index:11;display:none;border-radius:8px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.snow{position:absolute;top:-20px;color:#fbf5e8;opacity:.55;animation:fall linear infinite;pointer-events:none}@keyframes fall{to{transform:translate(24px,110vh)}}
+.lights{position:absolute;top:0;left:-4%;width:108%;display:flex;justify-content:space-between;border-top:1px solid #b59a6288}
+.lights i{width:8px;height:12px;border-radius:50%;background:#f0d9a0;box-shadow:0 0 14px 4px #e8c37655;margin-top:5px;animation:tw 2.4s infinite alternate}.lights i:nth-child(even){margin-top:15px;animation-delay:1.2s}
+.orn{position:absolute;top:0;width:1px;background:var(--gold)}.orn:after{content:"";position:absolute;bottom:-26px;left:-13px;width:27px;height:27px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3e2b0,#9c7f45)}
+.video{width:100%;max-width:640px;margin:0 auto 26px;padding:10px;background:#fdfaf2;box-shadow:0 14px 34px #3b231f55}
+.video video{display:block;width:100%;height:auto;max-height:75vh;object-fit:contain;background:#1d0d10}
+.empty{min-height:420px;display:grid;place-content:center;gap:14px;background:var(--wine);color:var(--ivory);padding:20px}
+.pickbox{display:none}.edit .pickbox{display:block;margin:0 0 18px}
+#s4 .col{width:100%;max-width:560px}#s4 textarea{font-size:clamp(20px,5.6vw,24px);line-height:1.8}
+</style></head><body>
+<section class="dark on" id="s0"><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="orn" style="left:11%;height:92px" aria-hidden="true"></div><div class="orn" style="right:12%;height:128px" aria-hidden="true"></div><h1>Mutlu Yıllar,<br>Furkan.</h1><textarea class="f" data-k="cover">Senin için hazırladığım küçük bir sürpriz…</textarea><button data-go="1">Mektubunu aç</button><button id="xbtn" hidden>♪ Müziği aç</button></section>
+
+<section id="s1"><div class="col"><h2>Sana bir mektup</h2>
+<div class="env" id="env" role="button" tabindex="0" aria-label="Zarfı aç"><i></i><i class="sheet"></i><i class="front"></i><i class="flap"></i><b class="seal">F</b></div>
+<p id="hint">Mühre dokun</p>
+<div id="letterBox"><div class="paper"><textarea class="f script" data-k="letter">Sevgili Furkan,
+
+Yıl kapısını kapatmadan önce birkaç şeyi saklamak istedim: küçük anları, sessiz olanları, bittikten çok sonra bile beni gülümsetenleri.
+
+2026’mda olduğun için teşekkür ederim. Umarım yeni yıl sana karşı hem nazik hem cömert olur.
+
+Tüm kalbimle,
+ben</textarea></div><button data-go="2">2026’ya dönelim</button></div></div></section>
+
+<section id="s2"><h2>2026’dan anılarımız</h2><p>Bir yıla açılan on iki küçük pencere.</p><div class="grid" id="year"></div><button data-go="3">Küçük anılarımız</button></section>
+
+<section id="s3"><h2>Küçük anılarımız</h2><div class="col">
+<label class="pick pickbox">🎬 Videoyu buraya yükle<input type="file" id="vin"></label><p class="pickbox" id="vstat" role="status">En fazla 32 MB.</p>
+<div class="video"><video id="video" controls playsinline preload="metadata" hidden></video><div class="empty" id="vempty">Antalya gecesi videosu</div></div>
+<textarea class="f script" style="text-align:center" data-k="vcap">“Antalya’da bir gece. Sen scooter sürüyorsun, ben arkanda hem korkuyorum hem video çekiyorum. Rüzgâr yüzüme çarpıyor, bir yandan düşeceğiz diye panikliyorum ama bir yandan da çok mutluyum. Şu an o ana dönmek için ne gerekiyorsa yapardım.”</textarea>
+<div class="paper"><h2>Söyleyemediklerim biraz da burada.</h2><p style="margin-bottom:14px">Bülent Ortaçgil, “Bu Su Hiç Durmaz”</p><a class="pick" style="text-decoration:none" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=B%C3%BClent+Orta%C3%A7gil+Bu+Su+Hi%C3%A7+Durmaz" onclick="halt();document.getElementById('video').pause()">Şarkıyı çal</a><button id="song" hidden>Şarkıyı çal</button><div hidden><label class="pick">🎵 MP3 şarkını yükle veya değiştir<input type="file" accept="audio/*,.mp3" id="mp3"></label><p id="track">Henüz şarkı eklenmedi.</p></div></div>
+<button data-go="4">2027 ve daha nice yıllara</button></div></section>
+
+<section class="dark" id="s4"><h1 class="end">2027 ve daha<br>nice yıllara</h1><div class="col"><textarea class="f script" style="text-align:center" data-k="end">Henüz yazmadığımız sayfalara.
+Ağır sabahlara, cesur kararlara, kahkahalara ve her seferinde birbirimize dönen yollara.
+Mutlu yıllar, sevgilim.</textarea></div><button data-go="0">Baştan oku</button></section>
+
+<button id="veil" style="position:fixed;inset:0;z-index:20;width:100%;border:0;border-radius:0;font-size:26px;background:radial-gradient(circle at 50% 40%,var(--wine),var(--deep))" onclick="muted=false;bg('x');this.remove()">✦<br>Hediyeni açmak için dokun</button>
+<div id="bar"><button id="mute" hidden>Müziği kapat</button><button id="edit">Düzenle</button><button id="save" hidden>Kaydet</button></div>
+<div id="msg" role="status"></div><audio id="audio" loop></audio>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let db,assets,local=false,ready=true,dirty=false,data={t:{"a0d": "tarihlere takılmayalım", "a0m": "Ocakta hiç fotoğrafımız yokmuş neden doğum günümde bile fotoğraf çekmedik😭", "a0t": "Ocak", "a10d": "30.11.2026", "a10m": "Bize dair nedensizce \nen safe hissettiğim fotoğraf", "a10t": "Kasım", "a11d": "10.12.2026", "a11m": "Aralık ayını özetleyen \nbir fotoğraf ", "a11t": "Aralık", "a1d": "14.02.2026", "a1m": "Benden bir Michelin yıldızı \nkapan o mükemmel yemek", "a1t": "Şubat", "a2d": "tarihlere takılmayalım demiştim", "a2m": "Pankartı boşuna taşımadık \nherhalde", "a2t": "Mart", "a3d": "25.04.2026", "a3m": "Adanada yöresel bişi yemediğimiz ilk ve tek anın kayda geçmiş görüntüsü", "a3t": "Nisan", "a4d": "08.05.2026", "a4m": "Yılın en gururlu ve duygusal anı🥹", "a4t": "Mayıs", "a5d": "01.06.2026", "a5m": "Böyle bir fotoğrafımız olduğunu bile bilmiyorsun muhtemelen", "a5t": "Haziran", "a6d": "07.07.2026", "a6m": "Benim dünyamı değiştiren insanın\n doğduğu gün", "a6t": "Temmuz", "a7d": "01.08.2026", "a7m": "Hayat hayatlıyor dediğim sonsuza kadar sürsün istediğim bir tatildi", "a7t": "Ağustos", "a8d": "❤️", "a8m": "Bu fotoğrafımız gözüme hep çok tatlı geliyor", "a8t": "Eylül", "a9d": "14.10.2026", "a9m": "😘", "a9t": "Ekim", "b0d": "14.02.2026", "b0t": "En sevdiğim yüz", "end": "Yeni yılda en çok istediğim şeylerden biri, kendinin ne kadar güzel şeyleri hak ettiğini hiç unutmaman.\n\nUmarım karşına hep güzel ihtimaller çıkar. Bir şeyler için heyecanlanır, yeni hayaller kurar, henüz gerçekleşmemiş şeyleri düşünürken bile mutlu olursun. Geleceğe bakarken içinde hep bir merak ve umut olsun.\n\nBen senin için güzel şeyler olmasını gerçekten çok istiyorum. İstediğin hayatı yaşayabildiğin, kendinle gurur duyduğun, bol bol güldüğün bir yıl olsun.\n\n2027 sana çok güzel davransın. ♡", "letter": "Furkan’a,\n\nBir yıl daha bitiyor. Takvimler değişiyor, yeni bir yıl başlıyor. İnsan böyle zamanlarda ister istemez geride bıraktığı günleri, yaşadığı anları, hayatına dokunan insanları düşünüyor. Ben de bu yılın son günlerinde dönüp baktığımda aklımda pek çok şey buluyorum. Ama en çok da birlikte biriktirdiğimiz anılar geliyor gözümün önüne.\n\nBirlikte gittiğimiz yerler, yaptığımız planlar, bazen saatlerce konuştuğumuz geceler, bazen de hiçbir şey yapmadan sadece yan yana olduğumuz zamanlar… Hepsinin bende ayrı bir yeri var. Belki o anlarda sıradan gelen bazı şeylerin, zaman geçtikçe ne kadar kıymetli olduğunu daha iyi anlıyoruz.\n\nBu yıl her zaman kolay değildi. Güldüğümüz kadar zorlandığımız, birbirimizi anladığımız kadar anlamakta güçlük çektiğimiz zamanlar da oldu. Ama bütün bunların arasında benim için değerini hiç kaybetmeyen bir şey vardı: Senin hayatımda olman ve birlikte yaşadığımız onca güzel şey.\n\nBazen insan en çok sevdiği kişiye, sevgisini hissettirmesi gerektiğini unutabiliyor. Ben de geriye dönüp baktığımda keşke bazı anlarda daha dikkatli olsaydım, bazı şeyleri daha iyi anlatabilseydim dediğim zamanlar buluyorum. Sana hissettirmek istediğim çok şey var ama bazen kelimeler de insanın içinde biriktirdiklerini anlatmaya yetmiyor.\n\nSenden bu yeni yılda büyük sözler, kusursuz günler ya da her şeyin bir anda yoluna girmesini dilemiyorum. Sadece ikimiz için de daha huzurlu, daha güzel, birbirimizi daha iyi duyabildiğimiz günler olsun istiyorum.\n\nYeni yılın sana güzellikler getirmesini, emek verdiğin her şeyin karşılığını almanı, bol bol gülmeni ve kendin için istediğin hayatı yaşayabilmeni diliyorum. Karşına güzel fırsatlar, unutulmaz anlar ve seni gerçekten mutlu eden insanlar çıksın.\n\nVe umarım 2027, bize de güzel şeyler getirir. Birlikte ya da hayatın bizi götürdüğü her yerde, birbirimizin hayatında güzel izler bırakmaya devam edebiliriz.\n\nBu küçük sürprizi hazırlarken tek istediğim, yeni yılın ilk günlerinde yüzünde küçük de olsa bir gülümseme oluşturabilmekti.\n\nİyi ki hayatımda yerin var.\n\nMutlu yıllar, Furkan. ♡", "n1": "Bazen beni güldürmeni, bazen hiçbir şey yapmadan yanımda olmanı, kendine has huylarını ve seni sen yapan bütün küçük ayrıntıları seviyorum. Her zaman kolay biri olmasan da benim için özel bir yerin var.", "n3": "Yeni yılda her şeyin gönlünce olmasını, daha az yorulmanı, daha çok gülmeni ve kendini iyi hissettiğin günlerin çoğalmasını diliyorum. Umarım hayata karşı umutla bakacak ve heyecanlacak şeyler yaşadığın bir yıl olur."},p:{}},urls={"a0": "a0.jpg", "a1": "a1.jpg", "a2": "a2.jpg", "a3": "a3.jpg", "a4": "a4.jpg", "a5": "a5.jpg", "a6": "a6.jpg", "a7": "a7.jpg", "a8": "a8.jpg", "a9": "a9.jpg", "a10": "a10.jpg", "a11": "a11.jpg"},auto,queue=Promise.resolve();
+function say(m){const e=$('#msg');e.textContent=m;e.style.display='block';clearTimeout(say.t);say.t=setTimeout(()=>e.style.display='none',4500)}
+function card(id,title){const d=document.createElement('div');d.className='pol';d.dataset.p=id;
+d.innerHTML=`<div class="ph"><span>♡</span><label class="pick">Fotoğraf yükle<input type="file" accept="image/*"></label></div><input class="f date" data-k="${id}d" placeholder="Tarih" aria-label="Tarih"><input class="f title" data-k="${id}t" placeholder="${title}" aria-label="Başlık"><textarea class="f" data-k="${id}m" placeholder="Kısa bir anı" aria-label="Açıklama"></textarea>`;return d}
+['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'].forEach((m,i)=>$('#year').append(card('a'+i,m)));
+$$('.f').forEach(f=>{f.readOnly=true;f.defaultText=f.value;f.oninput=()=>{data.t[f.dataset.k]=f.value;dirty=true;fit(f);clearTimeout(auto);auto=setTimeout(save,1500)}});
+function fit(f){if(f.tagName=='TEXTAREA'&&f.offsetParent){f.style.height='auto';f.style.height=f.scrollHeight+'px'}}
+function paint(){$$('.f').forEach(f=>{f.value=data.t[f.dataset.k]??f.defaultText;fit(f)});
+$$('.pol').forEach(c=>{const v=data.p[c.dataset.p],ph=c.querySelector('.ph'),u=urls[c.dataset.p]||(typeof v=='string'?'/_blob/'+v:'');ph.style.backgroundImage=u?`url("${encodeURI(u)}")`:'';ph.classList.toggle('has',!!u)});showVideo()}
+function go(n){$$('section').forEach((s,i)=>s.classList.toggle('on',i==n));$('#bar').style.display=n?'flex':'none';scrollTo(0,0);$('#audio').pause();$('#video').pause();bg(n==0?'x':n==3?null:'p');$$('.f').forEach(fit)}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(+b.dataset.go));
+function openEnv(){$('#env').classList.add('open');$('#hint').hidden=true;setTimeout(()=>{$('#letterBox').classList.add('on');$$('#s1 .f').forEach(fit);$('#letterBox').scrollIntoView({behavior:'smooth'})},1700)}
+$('#env').onclick=openEnv;$('#env').onkeydown=e=>{if(e.key=='Enter')openEnv()};
+$('#edit').onclick=()=>{if(!ready)return say('Hediyen hâlâ yükleniyor. Birazdan tekrar dene.');const on=document.body.classList.toggle('edit');$('#edit').textContent=on?'Önizle':'Düzenle';$('#save').hidden=!on;$$('.f').forEach(f=>f.readOnly=!on);if(on&&$('#s1').classList.contains('on'))openEnv();$$('.f').forEach(fit)};
+/* on-device storage */
+const idb=new Promise((y,n)=>{const r=indexedDB.open('furkan',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>y(r.result);r.onerror=n});
+async function kv(k,v){const d=await idb;return new Promise((y,n)=>{const s=d.transaction('k',v===undefined?'readonly':'readwrite').objectStore('k'),r=v===undefined?s.get(k):s.put(v,k);r.transaction.oncomplete=()=>y(r.result);r.transaction.onerror=n})}
+function save(){clearTimeout(auto);return queue=queue.then(write)}
+async function write(){try{if(local)await kv('data',data);else await db.doc('gift/main').set(data);dirty=false;say(local?'Yalnızca bu cihaza kaydedildi.':'Kaydedildi.')}catch(e){say('Kaydedilemedi. Sayfayı açık tut ve Kaydet’e tekrar dokun.')}}
+$('#save').onclick=save;
+function shrink(file){return new Promise((y,n)=>{const i=new Image();i.onload=()=>{const k=Math.min(1,1400/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);c.toBlob(b=>b?y(b):n(),'image/jpeg',.85)};i.onerror=n;i.src=URL.createObjectURL(file)})}
+$$('.pol input[type=file]').forEach(inp=>inp.onchange=async()=>{const id=inp.closest('.pol').dataset.p,file=inp.files[0];if(!file)return;say('Fotoğrafın ekleniyor…');
+try{const b=await shrink(file);urls[id]=URL.createObjectURL(b);data.p[id]=local?b:(await assets.upload(b)).id;paint();await save()}catch(e){delete urls[id];paint();say('Fotoğraf yüklenemedi. Başka bir tane ya da ekran görüntüsünü dene.')}});
+function setSong(f){$('#audio').src=URL.createObjectURL(f);$('#track').textContent=f.name||'Şarkın'}
+/* background music */
+let ac,cur,gain,next=0,muted=false;const pos={x:0,p:0};
+const X=[67,1.5,69,.5,67,1,64,3,67,1.5,69,.5,67,1,64,3,74,2,74,1,71,3,72,2,72,1,67,3,69,2,69,1,72,1.5,71,.5,69,1,67,1.5,69,.5,67,1,64,3,69,2,69,1,72,1.5,71,.5,69,1,67,1.5,69,.5,67,1,64,3,74,2,74,1,77,1.5,74,.5,71,1,72,3,76,3,72,1,67,1,64,1,67,1.5,65,.5,62,1,60,6];
+const P=[48,55,64,67,72,67,64,55,45,52,60,64,69,64,60,52,41,48,57,60,67,60,57,48,43,50,59,62,71,62,59,50];
+function note(m,t,len,vol){[[1,'triangle',vol],[2,'sine',vol/4]].forEach(([h,type,v])=>{const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=440*2**((m-69)/12)*h;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(g).connect(gain);o.start(t);o.stop(t+len)})}
+function tick(){if(!cur||ac.state!='running')return;if(next<ac.currentTime)next=ac.currentTime+.05;while(next<ac.currentTime+.4){if(cur=='x'){const i=pos.x%(X.length/2),d=X[i*2+1]*.55;note(X[i*2]+12,next,d+.8,.09);next+=d;pos.x++}else{const i=pos.p%P.length;note(P[i],next,2.6,.1);next+=.52;pos.p++}}}
+function halt(){if(gain){gain.disconnect();gain=null}cur=null}
+function bg(k){if(muted||!k){halt();return}try{if(navigator.audioSession)navigator.audioSession.type='playback';ac||=new(window.AudioContext||window.webkitAudioContext)();ac.resume();if(cur!=k){halt();cur=k;if(k=='x')pos.x=0;gain=ac.createGain();gain.connect(ac.destination);next=0}}catch(e){}}
+setInterval(tick,100);
+const btns=()=>{$('#xbtn').textContent=cur=='x'?'♪ Müziği kapat':'♪ Müziği aç';$('#mute').textContent=muted?'Müziği aç':'Müziği kapat'};
+$('#xbtn').onclick=()=>{muted=cur=='x';bg('x');btns()};
+$('#s0').addEventListener('click',e=>{if(!e.target.closest('button')&&!cur){muted=false;bg('x');btns()}});
+$('#mute').onclick=()=>{muted=!muted;$('#audio').pause();$('#video').pause();bg('p');btns()};
+addEventListener('click',()=>setTimeout(btns));
+document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend():ac.resume()});
+/* video */
+let vurl='';function showVideo(){const u=urls.v||(typeof data.v=='string'?'/_blob/'+data.v:'video.mp4');const v=$('#video');v.hidden=!u;$('#vempty').hidden=!!u;if(u&&u!=vurl){vurl=u;v.src=u+'#t=0.1'}}
+$('#vin').onchange=async e=>{const f=e.target.files[0];if(!f)return;const info=m=>$('#vstat').textContent=m,mb=(f.size/1048576).toFixed(1)+' MB';
+const type=f.type||(/\.mov$/i.test(f.name)?'video/quicktime':/\.(mp4|m4v)$/i.test(f.name)?'video/mp4':'');
+if(!type.startsWith('video/'))return info('Bu bir video dosyası değil: '+f.name);
+if(f.size>32*1048576)return info('Video '+mb+', sınır 32 MB. Videoyu kendine WhatsApp’tan gönderip kaydedersen küçülür; o kopyayı yükle.');
+info('Yükleniyor ('+mb+'), sayfayı kapatma…');
+try{const b=f.type?f:new Blob([f],{type});data.v=local?b:(await assets.upload(b)).id;urls.v=URL.createObjectURL(b);showVideo();await save();info('Video eklendi ('+mb+').')}catch(x){info('Yüklenemedi ('+type+', '+mb+'): '+(x.message||x.code||'bilinmeyen hata'))}};
+$('#video').onplay=()=>{$('#audio').pause();halt()};
+$('#mp3').onchange=async e=>{const f=e.target.files[0];if(!f)return;setSong(f);try{await kv('song',f);say('Şarkı bu cihaza kaydedildi.')}catch(x){say('Şarkı, sayfayı kapatana kadar çalar.')}};
+$('#song').onclick=()=>{const a=$('#audio');if(!a.src)return say('Henüz şarkı eklenmedi.');if(a.paused){halt();$('#video').pause();a.play().catch(()=>say('Bu dosya çalınamadı. Başka bir MP3 dene.'))}else a.pause()};
+$('#audio').onplay=$('#audio').onpause=()=>$('#song').textContent=$('#audio').paused?'Şarkıyı çal':'Duraklat';
+for(let i=0;i<30;i++){const x=document.createElement('span');x.className='snow';x.textContent=i%4?'•':'❄';x.style.cssText=`left:${Math.random()*96}%;font-size:${7+Math.random()*9}px;animation-duration:${8+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;$('#s0').append(x)}
+$$('.dark').forEach(s=>{for(let i=0;i<24;i++){const x=document.createElement('span');x.className='star';x.textContent=i%3?'·':'✦';x.style.cssText=`left:${Math.random()*96}%;top:${Math.random()*94}%;animation-delay:${Math.random()*3}s`;s.append(x)}});
+addEventListener('beforeunload',e=>{if(dirty)e.preventDefault()});
+$('#edit').remove();$('#save').remove();document.fonts.ready.then(()=>$$('.f').forEach(fit));
+paint();
+</script></body></html>
